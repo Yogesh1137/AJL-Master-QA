@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="ajlmaster.qa.tests.LoginPageTest">
+      <class name="ajlmaster.qa.tests.CrewTransferPageTest">
         <methods>
           <include name="setup"/>
           <include name="teardown"/>
-          <include name="validLogintest"/>
+          <include name="addEmployeeTransfer"/>
         </methods>
-      </class> <!-- ajlmaster.qa.tests.LoginPageTest -->
+      </class> <!-- ajlmaster.qa.tests.CrewTransferPageTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

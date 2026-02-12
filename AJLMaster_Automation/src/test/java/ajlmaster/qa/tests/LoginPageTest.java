@@ -11,22 +11,20 @@ public class LoginPageTest extends BaseSetup {
 	@Test
 	public void validLogintest() {
 
-		LoginPage Login = new LoginPage(driver);
+		LoginPage login = new LoginPage(driver);
 
-		Login.enterUsername(config.getValue("username"));
-		Login.enterPassword(config.getValue("password"));
-		Login.enterLoginbutton();
+		login.Login(config.getValue("username"), config.getValue("password"));
 
 		// Verify Username
 
-		String ActualUserName = Login.verifyUserName();
+		String ActualUserName = login.verifyUserName();
 
 		String ExpectedUserName = config.getValue("username");
 
 		Assert.assertEquals(ActualUserName, ExpectedUserName,
 				"✅ Valid Login - But Username is Missmatched: Actual Username is :" + ActualUserName);
 
-		Login.logOut();
+		login.logOut();
 	}
 
 }

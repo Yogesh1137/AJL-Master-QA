@@ -6,13 +6,13 @@
   </listeners>
   <test thread-count="5" name="MasterTest(failed)">
     <classes>
-      <class name="ajlmaster.qa.tests.LoginPageTest">
+      <class name="ajlmaster.qa.tests.CrewTransferPageTest">
         <methods>
           <include name="setup"/>
           <include name="teardown"/>
-          <include name="validLogintest"/>
+          <include name="addEmployeeTransfer"/>
         </methods>
-      </class> <!-- ajlmaster.qa.tests.LoginPageTest -->
+      </class> <!-- ajlmaster.qa.tests.CrewTransferPageTest -->
     </classes>
   </test> <!-- MasterTest(failed) -->
 </suite> <!-- Failed suite [Suite] -->

@@ -1,68 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-27T23:32:05 IST" name="Default suite" finished-at="2026-01-27T23:32:25 IST" duration-ms="19819">
+  <suite started-at="2026-02-12T21:57:57 IST" name="Suite" finished-at="2026-02-12T21:59:42 IST" duration-ms="104795">
     <groups>
     </groups>
-    <test started-at="2026-01-27T23:32:05 IST" name="Default test" finished-at="2026-01-27T23:32:25 IST" duration-ms="19819">
+    <test started-at="2026-02-12T21:57:57 IST" name="MasterTest" finished-at="2026-02-12T21:59:42 IST" duration-ms="104795">
       <class name="ajlmaster.qa.tests.LoginPageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:ajlmaster.qa.tests.LoginPageTest@26d9b808]" started-at="2026-01-27T23:32:05 IST" name="setup" finished-at="2026-01-27T23:32:19 IST" duration-ms="13510" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:ajlmaster.qa.tests.LoginPageTest@335b5620]" started-at="2026-02-12T21:57:57 IST" name="setup" finished-at="2026-02-12T21:58:02 IST" duration-ms="4823" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="validLogintest()[pri:0, instance:ajlmaster.qa.tests.LoginPageTest@26d9b808]" started-at="2026-01-27T23:32:19 IST" name="validLogintest" finished-at="2026-01-27T23:32:25 IST" duration-ms="5735" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[✅ Valid Login - But Username is Missmatched: Actual Username :ajlabhishek expected [Amnex@1234] but found [ajlabhishek]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: ✅ Valid Login - But Username is Missmatched: Actual Username :ajlabhishek expected [Amnex@1234] but found [ajlabhishek]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1590)
-at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-at org.testng.Assert.assertEquals(Assert.java:132)
-at org.testng.Assert.assertEquals(Assert.java:656)
-at ajlmaster.qa.tests.LoginPageTest.validLogintest(LoginPageTest.java:26)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method signature="validLogintest()[pri:0, instance:ajlmaster.qa.tests.LoginPageTest@335b5620]" started-at="2026-02-12T21:58:02 IST" name="validLogintest" finished-at="2026-02-12T21:58:39 IST" duration-ms="36846" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLogintest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:ajlmaster.qa.tests.LoginPageTest@26d9b808]" started-at="2026-01-27T23:32:25 IST" name="teardown" finished-at="2026-01-27T23:32:25 IST" duration-ms="463" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:ajlmaster.qa.tests.LoginPageTest@335b5620]" started-at="2026-02-12T21:58:39 IST" name="teardown" finished-at="2026-02-12T21:58:39 IST" duration-ms="412" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- ajlmaster.qa.tests.LoginPageTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      <class name="ajlmaster.qa.tests.CrewTransferPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:ajlmaster.qa.tests.CrewTransferPageTest@7803bfd]" started-at="2026-02-12T21:58:39 IST" name="setup" finished-at="2026-02-12T21:58:43 IST" duration-ms="3167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addEmployeeTransfer()[pri:0, instance:ajlmaster.qa.tests.CrewTransferPageTest@7803bfd]" started-at="2026-02-12T21:58:43 IST" name="addEmployeeTransfer" finished-at="2026-02-12T21:59:42 IST" duration-ms="59040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployeeTransfer -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:ajlmaster.qa.tests.CrewTransferPageTest@7803bfd]" started-at="2026-02-12T21:59:42 IST" name="teardown" finished-at="2026-02-12T21:59:42 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- ajlmaster.qa.tests.CrewTransferPageTest -->
+    </test> <!-- MasterTest -->
+  </suite> <!-- Suite -->
 </testng-results>

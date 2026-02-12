@@ -9,6 +9,8 @@
   <test thread-count="5" name="MasterTest">
     <classes>
       <class name="ajlmaster.qa.tests.LoginPageTest"/>
+            <class name="ajlmaster.qa.tests.CrewTransferPageTest"/>
+
     </classes>
   </test> <!-- MasterTest -->
 </suite> <!-- Suite -->

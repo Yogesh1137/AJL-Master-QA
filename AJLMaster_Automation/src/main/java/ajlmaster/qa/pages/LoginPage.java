@@ -22,11 +22,11 @@ public class LoginPage {
 
 	// Locators
 
-	By usernameInput = By.xpath("//input[@id='UserName']");
-	By passwordInput = By.xpath("//input[@id='password']");
-	By loginButton = By.xpath("//button[normalize-space()='Login']");
-	By userNameDropdown = By.xpath("//div[contains(@class,'user-name')]");
-	By logOutBtn = By.xpath("//span[normalize-space()='Log out']");
+	private By usernameInput = By.xpath("//input[@id='UserName']");
+	private By passwordInput = By.xpath("//input[@id='password']");
+	private By loginButton = By.xpath("//button[normalize-space()='Login']");
+	private By userNameDropdown = By.xpath("//div[contains(@class,'user-name')]");
+	private By logOutBtn = By.xpath("//span[normalize-space()='Log out']");
 
 	// Action >> Methods
 
@@ -45,6 +45,13 @@ public class LoginPage {
 	public void enterLoginbutton() {
 
 		Wait.until(ExpectedConditions.elementToBeClickable(loginButton)).click();
+	}
+
+	public void Login(String Username, String Password) {
+
+		enterUsername(Username);
+		enterPassword(Password);
+		enterLoginbutton();
 	}
 
 	public String verifyUserName() {
